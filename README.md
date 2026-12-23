@@ -1,7 +1,4 @@
 live site link https://car-parts-8c7dd.web.app
-- Admin Credentials
-- Email:admin@gmail.com
-- Password:123456
 
 Project overview
 
